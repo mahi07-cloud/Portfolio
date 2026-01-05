@@ -5,8 +5,8 @@ A modern, high-performance portfolio website designed to showcase my skills and 
 Built with a "Cyber-Data Intelligence" aesthetic featuring glassmorphism, smooth animations, and a fully responsive layout.
 
 ## 🚀 Live Demo
-**[Click here to view the Live Website](https://mahi07-cloud.github.io/Portfolio/)**
-*(Note: If the link doesn't work yet, go to your Repo Settings > Pages and set the source to 'main')*
+**[Click here to view the Live Website](https://mahendar-analyst.netlify.app/)**
+
 
 ## 🛠️ Tech Stack
 * **Structure:** HTML5 (Semantic)
